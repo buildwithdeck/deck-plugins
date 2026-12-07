@@ -46,7 +46,7 @@ Deck (https://deck.co) runs browser agents that sign in to websites without publ
 
 - Documentation: https://docs.deck.co
 - Website: https://deck.co
-- Privacy: https://deck.co/end-user-privacy-policy
+- Privacy: https://deck.co/privacy-policy
 
 ## License
 
