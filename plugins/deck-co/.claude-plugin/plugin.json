@@ -19,6 +19,6 @@
     "automation",
     "no-api"
   ],
-  "privacyPolicyUrl": "https://deck.co/end-user-privacy-policy",
+  "privacyPolicyUrl": "https://deck.co/privacy-policy",
   "icon": ".claude-plugin/icon.png"
 }

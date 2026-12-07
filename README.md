@@ -20,7 +20,7 @@ Then sign in with your Deck account when prompted.
 ## Docs
 
 - Deck documentation: https://docs.deck.co
-- Privacy: https://deck.co/end-user-privacy-policy
+- Privacy: https://deck.co/privacy-policy
 
 ## License
 
