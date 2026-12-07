@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "deck": {
+      "type": "http",
+      "url": "https://mcp.deck.co/mcp"
+    },
+    "deck-docs": {
+      "type": "http",
+      "url": "https://docs.deck.co/mcp"
+    }
+  }
+}

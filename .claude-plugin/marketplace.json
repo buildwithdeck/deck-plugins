@@ -1,0 +1,19 @@
+{
+  "name": "deck-plugins",
+  "owner": {
+    "name": "Deck Software Inc.",
+    "url": "https://deck.co"
+  },
+  "metadata": {
+    "description": "Official Deck plugins: run Deck browser agents from Claude to fetch bills and data from portals without APIs."
+  },
+  "plugins": [
+    {
+      "name": "deck-co",
+      "source": "./plugins/deck-co",
+      "description": "Run Deck browser agents from Claude: connect portals without APIs, fetch bills and invoices, build tasks and workflows, and debug runs.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
