@@ -1,4 +1,4 @@
-# Deck for Claude
+# Deck Agents for Claude
 
 Deck (https://deck.co) runs browser agents that sign in to websites without public APIs, such as utility, vendor, telecom and billing portals. They complete a task and return structured JSON plus the original files. This plugin lets Claude manage and run those agents from a conversation. Use it to connect a portal, fetch bills and invoices, build reusable tasks, workflows and schedules, and find out why a run failed.
 
