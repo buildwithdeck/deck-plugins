@@ -12,7 +12,7 @@
       "name": "deck-co",
       "source": "./plugins/deck-co",
       "description": "Run Deck browser agents from Claude: connect portals without APIs, fetch bills and invoices, build tasks and workflows, and debug runs.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "productivity"
     }
   ]
