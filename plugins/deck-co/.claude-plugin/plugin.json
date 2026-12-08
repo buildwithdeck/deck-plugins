@@ -1,7 +1,7 @@
 {
   "name": "deck-co",
   "displayName": "Deck Agents",
-  "version": "0.2.0",
+  "version": "0.1.0",
   "description": "Run Deck browser agents from Claude: connect portals without APIs, fetch bills and invoices, build tasks and workflows, and debug runs through Deck's hosted MCP server.",
   "author": {
     "name": "Deck Software Inc.",
