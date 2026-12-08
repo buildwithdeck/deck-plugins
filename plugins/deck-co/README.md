@@ -4,13 +4,9 @@ Deck (https://deck.co) runs browser agents that sign in to websites without publ
 
 ## What's included
 
-### Skills
+### Skill
 
-| Skill | Use it when you say things like |
-|---|---|
-| **deck-platform** | "Set up a Deck agent for hotel reservations", "Create a task that downloads statements", "Schedule this monthly" |
-| **fetch-bills** | "Fetch my latest bill from Con Edison", "Pull last quarter's vendor invoices into a table" |
-| **troubleshoot-runs** | "Why did run trun_123 fail?", "My task is stuck in learning", "The agent keeps asking for MFA" |
+**deck**: Deck's official agent skill (from https://docs.deck.co/skill.md). It covers building agents and tasks, collecting credentials, running tasks against sites without APIs, chaining workflows, scheduling triggers, and handling MFA and verification prompts. It triggers on requests like "Create a Deck agent that fetches my latest bill", "Run this task on all my credentials" or "Set up a workflow that rebooks when the price drops".
 
 ### MCP servers
 
@@ -30,11 +26,9 @@ Deck (https://deck.co) runs browser agents that sign in to websites without publ
 
 ## How your data is handled
 
-- **Credentials never pass through Claude.** Logins are collected through a secure Deck credential link and stored in Deck's Credential Vault. The plugin tells Claude never to ask for, accept or store passwords or MFA codes in chat.
+- **Credentials never pass through Claude.** Logins are collected through a secure Deck credential link and stored in Deck's Credential Vault. The plugin tells Claude never to ask for passwords or MFA codes in chat.
 - The plugin sends requests only to the two Deck servers above. It runs no local code, hooks or scripts and collects no telemetry.
-- Run results (for example bill amounts, due dates and captured documents) come back from your Deck organization into the conversation. Account numbers are shown masked to the last four digits.
-- Claude asks for confirmation before any run that writes to a portal, such as submitting a form or making a payment.
-- Deck does not automate banking portals, and the plugin declines those requests.
+- Run results (for example bill amounts, due dates and captured documents) come back from your Deck organization into the conversation.
 
 ## Usage tips
 
