@@ -11,7 +11,7 @@
     {
       "name": "deck-co",
       "source": "./plugins/deck-co",
-      "description": "Run Deck browser agents from Claude: connect portals without APIs, fetch bills and invoices, build tasks and workflows, and debug runs.",
+      "description": "Official Deck plugin: from Claude, send Deck agents to log into portals without APIs and run tasks there.",
       "version": "0.1.0",
       "category": "productivity"
     }

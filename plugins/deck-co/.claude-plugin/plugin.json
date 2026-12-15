@@ -2,7 +2,7 @@
   "name": "deck-co",
   "displayName": "Deck Agents",
   "version": "0.1.0",
-  "description": "Run Deck browser agents from Claude: connect portals without APIs, fetch bills and invoices, build tasks and workflows, and debug runs through Deck's hosted MCP server.",
+  "description": "Official Deck plugin: from Claude, send Deck agents to log into portals without APIs and run tasks there.",
   "author": {
     "name": "Deck Software Inc.",
     "url": "https://deck.co"
@@ -13,7 +13,7 @@
   "keywords": [
     "deck",
     "browser-agents",
-    "computer-use",
+    "agentic workflow",
     "bill-fetch",
     "invoices",
     "automation",
